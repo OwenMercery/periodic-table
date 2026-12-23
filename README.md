@@ -1119,3 +1119,10 @@ Always verify critical facts manually.
 Improvements to chunking, prompts and ranking logic are welcome.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## ⚙️ Workflow
+Test flow in staging environment first.
+Backup your flow definitions.
+## 📄 License
+Apache-2.0
