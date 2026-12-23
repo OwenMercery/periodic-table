@@ -1110,3 +1110,12 @@ Before opening a PR, please open an issue with:
   - **What** you would like to add or change.
   - **Why** it belongs here, especially how it is general across domains and distinct from nearby principles.
   - **Citations or examples**, with classic papers especially helpful.
+
+
+## Limitations
+Retrieval quality depends heavily on document quality and embedding models.
+Always verify critical facts manually.
+## Contributing
+Improvements to chunking, prompts and ranking logic are welcome.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
